@@ -169,15 +169,17 @@
   "packageManager": "yarn@4.17.1",
   "resolutions": {
     "@azure/identity": "^4.14.1",
-    "cross-spawn": "7.1.0",
+    "cross-spawn": "7.1.1",
     "qs": "^6.17.1",
     "source-map-js": "^1.2.2",
     "tar": "8.0.2",
     "zod@npm:^4.1.12": "^4.6.7",
     "glob": "^14.0.6",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.10",
     "lighthouse": "^13.6.0",
     "@opentelemetry/instrumentation-http": "0.222.0",
-    "effect": "3.22.6"
+    "effect": "3.22.6",
+    "terser": "5.51.3",
+    "ws": "8.23.0"
   }
 }
