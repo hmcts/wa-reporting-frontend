@@ -175,7 +175,7 @@
     "tar": "8.0.2",
     "zod@npm:^4.1.12": "^4.6.7",
     "glob": "^14.0.6",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.10",
     "lighthouse": "^13.6.0",
     "@opentelemetry/instrumentation-http": "0.222.0",
     "effect": "3.22.6"
