@@ -180,6 +180,8 @@
     "@opentelemetry/instrumentation-http": "0.222.0",
     "effect": "3.22.6",
     "terser": "5.51.3",
-    "ws": "8.23.0"
+    "ws": "8.23.0",
+    "semver": "7.8.6",
+    "css-what": "8.1.0"
   }
 }
